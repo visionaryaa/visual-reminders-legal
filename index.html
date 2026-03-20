@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual reminders + widget Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Visual reminders + widget.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #07111f;
+      --panel: rgba(9, 19, 33, 0.78);
+      --text: #eef5ff;
+      --muted: #a8b7ca;
+      --accent: #4db2ff;
+      --accent-2: #1b66ff;
+      --border: rgba(255,255,255,0.12);
+      --shadow: 0 18px 60px rgba(0,0,0,0.28);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #eef6ff;
+        --panel: rgba(255,255,255,0.9);
+        --text: #122033;
+        --muted: #55657a;
+        --accent: #0f75ff;
+        --accent-2: #32b7ff;
+        --border: rgba(18,32,51,0.09);
+        --shadow: 0 18px 55px rgba(35,66,111,0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(77,178,255,0.26), transparent 34%),
+        radial-gradient(circle at top right, rgba(27,102,255,0.22), transparent 30%),
+        linear-gradient(180deg, var(--bg), color-mix(in srgb, var(--bg) 82%, black 18%));
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+    .hero, .card {
+      background: var(--panel);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      padding: 28px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -60px -60px auto;
+      width: 220px;
+      height: 220px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      opacity: 0.22;
+      border-radius: 50%;
+      filter: blur(12px);
+    }
+    .eyebrow {
+      display: inline-flex;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 0.98;
+    }
+    .lead {
+      max-width: 680px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .meta {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .links a {
+      color: white;
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--accent-2), var(--accent));
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .card {
+      padding: 22px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    p, li {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    a.inline {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Visual reminders + widget</h1>
+      <p class="lead">This app is designed to keep your reminders visual and simple. Most of your content stays on your device. This page explains what the app accesses, what it stores, and when data may leave your device.</p>
+      <div class="meta">Effective date: March 21, 2026</div>
+      <div class="links">
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="https://github.com/visionaryaa/visual-reminders-legal/issues">Privacy Contact</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>What the app stores</h2>
+        <p>The app stores your reminders, notes, links, chosen images, completion history, purchase unlock state, and notification schedule locally on your device so the app and widget can work together.</p>
+      </article>
+
+      <article class="card">
+        <h2>Photos access</h2>
+        <p>If you choose an image from your library, the app asks for photo access only for that purpose. The selected image is stored locally for your reminder and widget display.</p>
+      </article>
+
+      <article class="card">
+        <h2>Notifications</h2>
+        <p>If you schedule reminder notifications, the app requests local notification permission from iOS. Notification content, including an attached image when available, is generated on your device.</p>
+      </article>
+
+      <article class="card">
+        <h2>Google image search</h2>
+        <p>If you use the in-app Google Images browser, web content is loaded from Google. If you copy an image or image URL, the app reads the pasteboard to import that image into your reminder.</p>
+      </article>
+
+      <article class="card">
+        <h2>Purchases</h2>
+        <p>Lifetime Pro purchases and restore actions are handled by Apple through StoreKit. The developer does not receive your payment card information.</p>
+      </article>
+
+      <article class="card">
+        <h2>Data sharing</h2>
+        <p>The app is not designed to create user accounts or upload your reminders to the developer. Third-party services are only involved when you explicitly use them, such as Google Images or Apple purchase infrastructure.</p>
+      </article>
+
+      <article class="card">
+        <h2>Your choices</h2>
+        <ul>
+          <li>You can delete reminders and reminder images at any time inside the app.</li>
+          <li>You can deny photo access and notification permission in iOS Settings.</li>
+          <li>You can choose not to use the Google Images import flow.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Contact</h2>
+        <p>For privacy questions or removal requests, use the public contact channel on the repository issues page: <a class="inline" href="https://github.com/visionaryaa/visual-reminders-legal/issues">github.com/visionaryaa/visual-reminders-legal/issues</a>.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
